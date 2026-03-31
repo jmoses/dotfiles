@@ -25,7 +25,7 @@ if command -v zgenom &> /dev/null ; then
         zgenom ohmyzsh
         zgenom ohmyzsh plugins/brew
         zgenom ohmyzsh plugins/git
-        zgenom ohmyzsh plugins/asdf
+        zgenom ohmyzsh plugins/mise
         zgenom ohmyzsh plugins/fzf
         zgenom ohmyzsh plugins/gh
         zgenom ohmyzsh plugins/httpie
