@@ -44,6 +44,9 @@ fi
 # Do not upgrade random things
 export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
 
+# Fuck right off https://cli.github.com/telemetry
+export GH_TELEMETRY=false
+
 # Autocomplete with files if nothing known
 zstyle :completion::::: completer _complete _files
 
@@ -65,6 +68,8 @@ export RIPGREP_CONFIG_PATH=~/.ripgreprc
 export LOGDNA_WORKDIR=~/dev/mezmo
 export SDM_EMAIL=jon.moses@mezmo.com
 export LESS="-RX"
+export DOCKER_CLI_HINTS=false
+
 
 for f in ~/.zsh.d/*.sh ; do
     source $f
